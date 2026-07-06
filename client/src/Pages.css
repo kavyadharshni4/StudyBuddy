@@ -1,0 +1,96 @@
+.navbar-brand,.landing-h1{
+    color:rgb(43, 43, 121)
+}
+#nav-link{
+    display:flex;
+    gap:30px;
+}
+
+.landing-bg{
+    width:750px;
+    height:400px;
+}
+
+.login-form,.register-form{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    height:100vh;
+}
+.login-feilds,.register-feilds{
+    border:1px solid white;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:20px;
+    font-size:20px;
+}
+.login-form>h1,.register-form>h1{
+    color:rgb(43, 43, 121);
+}
+.offcanvas-body{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+    align-items:flex-start;
+}
+.offcanvas-body>.links{
+    margin-Left:10px;
+    text-decoration:none;
+    color:black;
+    font-size:20px;
+    font-weight:600;
+}
+.dropdown-menu{
+    width:fit-content;
+    text-align:center;
+}
+.view-parent{
+    display: flex;
+    flex-wrap: wrap;
+    width:100vw;
+    gap:30px;
+    margin-left: 30px;
+}
+.view-child{
+    border:2px solid rgb(236, 236, 250);
+    width:250px;
+    height:fit-content;
+    border-radius: 10px;
+    padding:12px;
+    background-color: rgb(236, 236, 250);
+}
+.view-child>button{
+    border-color: rgb(193, 28, 75);
+    background-color:rgb(193, 28, 75) ;
+    color:white;
+    border-radius: 5px;
+}
+.dashboard-total-courses,.dashboard-courses,.dashboard-total,.dashboard-admin-courses{
+    border:2px solid white;
+    width:333px;
+    padding:15px;
+    border-radius:10px;
+    background-color: rgb(237, 237, 247);
+}
+.dashboard-child,.dashboard-admin-child{
+    display:flex;
+    width:750px;
+    flex-wrap:wrap;
+    gap:40px;
+    border:2px solid white;
+    margin-left:30px;
+    justify-content:space-between;
+}
+.dashboard-parent,.dashboard-admin-parent{
+    display:flex;
+    flex-direction:row;
+    gap:60px;
+}
+.dashboard-quotes{
+    border:2px solid white;
+    width:500px;
+    background-color: rgb(237, 237, 247);
+    border-radius:10px;
+}

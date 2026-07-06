@@ -1,0 +1,37 @@
+# Dependency directories
+node_modules/
+/client/node_modules/
+/client/build/
+/client/coverage/
+/client/.pnp
+/client/.pnp.js
+
+# Build/target directories
+/server/target/
+/server/.mvn/wrapper/maven-wrapper.jar
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.settings/
+.classpath
+.project
+.factorypath
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
