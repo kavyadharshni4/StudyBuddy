@@ -15,7 +15,6 @@ StudyBuddy is a full-stack web application designed to connect students with cou
 ### 🔑 Admin Features
 - **Admin Dashboard**: Manage courses and monitor student statistics.
 - **Course Management**: Create new courses (defining title, description, and duration) and delete existing ones.
-- **Student Monitoring**: View list of registered students in the system.
 
 ---
 
@@ -124,7 +123,3 @@ Before setting up the project, make sure you have the following installed:
    The web application will open automatically in your browser at `http://localhost:3000`.
 
 ---
-
-## 🛡️ Security & Environment Guidelines
-- **Git Ignore**: The `server/src/main/resources/application.properties` file contains database credentials and is configured in `.gitignore` to prevent leaking keys/passwords to GitHub.
-- Never commit sensitive database credentials, API keys, or private certificates. Always copy the `.example` config template and update it locally.
